@@ -7,11 +7,20 @@ using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
 using System.IO;
 using System.IO.Compression;
+using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
+
+[assembly: AssemblyTitle("MC Texture Viewer")]
+[assembly: AssemblyDescription("Lightweight native Windows viewer for Minecraft resource packs and animated .mcmeta textures")]
+[assembly: AssemblyProduct("MC Texture Viewer")]
+[assembly: AssemblyCompany("ZenZenXD")]
+[assembly: AssemblyCopyright("Copyright (c) 2026 ZenZenXD")]
+[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.0.0")]
 
 namespace MCTextureViewer
 {
@@ -79,26 +88,6 @@ namespace MCTextureViewer
 
         [DllImport("dwmapi.dll")]
         private static extern int DwmSetWindowAttribute(IntPtr hwnd, int attr, ref int attrValue, int attrSize);
-
-        [DllImport("user32.dll")]
-        private static extern bool SetProcessDPIAware();
-
-        [DllImport("user32.dll")]
-        private static extern bool SetProcessDpiAwarenessContext(IntPtr dpiFlag);
-
-        public static void EnableCrispDpi()
-        {
-            try
-            {
-                // DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2 = -4
-                if (!SetProcessDpiAwarenessContext((IntPtr)(-4)))
-                    SetProcessDPIAware();
-            }
-            catch
-            {
-                try { SetProcessDPIAware(); } catch { }
-            }
-        }
 
         public static void EnableDarkTitleBar(Form form)
         {
@@ -1622,7 +1611,6 @@ namespace MCTextureViewer
         [STAThread]
         private static void Main(string[] args)
         {
-            Theme.EnableCrispDpi();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             string initial = (args != null && args.Length > 0) ? args[0] : null;

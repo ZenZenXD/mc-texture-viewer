@@ -9,8 +9,10 @@ if (-not (Test-Path $csc)) {
     throw "C# compiler not found at $csc"
 }
 
-$srcFile = Join-Path $root 'src\Program.cs'
-$outExe  = Join-Path $distDir 'MCTextureViewer.exe'
+$srcFile  = Join-Path $root 'src\Program.cs'
+$icoFile  = Join-Path $root 'src\app.ico'
+$manFile  = Join-Path $root 'src\app.manifest'
+$outExe   = Join-Path $distDir 'MCTextureViewer.exe'
 
 Write-Host "Building $outExe ..."
 & $csc `
@@ -18,6 +20,8 @@ Write-Host "Building $outExe ..."
     /target:winexe `
     /optimize+ `
     /platform:anycpu `
+    /win32icon:"$icoFile" `
+    /win32manifest:"$manFile" `
     /out:"$outExe" `
     /reference:System.dll `
     /reference:System.Core.dll `
