@@ -10,8 +10,9 @@ A fast, lightweight, 100% offline Windows desktop app (`.exe`) for browsing Mine
   - Pack sidebar with `pack.png` icon, Minecraft `§` color code formatting, texture/animated counts, resolution, pack format, and size.
   - Category tabs: **All**, **Animated**, **Items**, **Blocks**, **Entities**, **GUI**, **Other**.
   - Instant search, **S / M / L** tile sizes, and global Play/Pause toggle.
-  - Detail modal with Play/Pause, frame stepping (`◀` / `▶`), speed control (`0.5x` / `1x` / `2x`), full spritesheet strip toggle, `.mcmeta` viewer, **Copy path**, **Save .png** (also exports `.png.mcmeta`), and **Reveal in Explorer**.
-- **100% Native Windows Desktop App**: Pure C# WinForms + GDI+ with dark title bar — no browser, no Edge/Electron, no localhost server. Compiles to ~43 KB with zero external dependencies using Windows' built-in C# compiler.
+  - Detail modal with Play/Pause, frame stepping (`◀` / `▶`), speed control (`0.5x` / `1x` / `2x`), full spritesheet strip toggle, live **Frametime & Interpolate editor**, `.mcmeta` viewer, **Copy path**, **Save .png + .mcmeta**, and **Reveal in Explorer**.
+- **Multi-Select & Batch Tools**: Use `Ctrl + Click` (or `Shift + Click` / `Ctrl + A`) to select multiple textures, **Batch Speed** to change `frametime` and `interpolate` across all selected animated textures at once, and **Export Selected** to extract `.png` + `.png.mcmeta` files into any folder in one click.
+- **100% Native Windows Desktop App**: Pure C# WinForms + GDI+ with dark title bar and Per-Monitor V2 DPI sharpness — no browser, no Edge/Electron, no localhost server. Compiles to ~57 KB with zero external dependencies using Windows' built-in C# compiler.
 
 ## Images
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/1b6de8eb-e461-4e8d-8904-474db1916241" />
