@@ -13,6 +13,11 @@ A fast, lightweight, 100% offline Windows desktop app (`.exe`) for browsing Mine
   - Detail modal with Play/Pause, frame stepping (`◀` / `▶`), speed control (`0.5x` / `1x` / `2x`), full spritesheet strip toggle, `.mcmeta` viewer, **Copy path**, **Save .png** (also exports `.png.mcmeta`), and **Reveal in Explorer**.
 - **100% Native Windows Desktop App**: Pure C# WinForms + GDI+ with dark title bar — no browser, no Edge/Electron, no localhost server. Compiles to ~43 KB with zero external dependencies using Windows' built-in C# compiler.
 
+## Images
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/1b6de8eb-e461-4e8d-8904-474db1916241" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/ef6f74e5-d406-4e41-9900-90beb3115877" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3b1a0bff-0ab6-40f8-b9a7-4477e490ff25" />
+
 ## Quick Start
 1. Download `MCTextureViewer.exe` from the **Releases** page (or build it yourself below).
 2. Double-click `MCTextureViewer.exe` (or drag a folder / `.zip` directly onto the `.exe`).
